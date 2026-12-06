@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-06",
+  "patterns": {
+    "UWorld": "48 8B 05 ? ? ? ? 48 8B 88 ? ? ? ? 48 85 C9 74 ? 48 8B 49",
+    "GNames": "E8 ? ? ? ? 48 8D 1D ? ? ? ? EB ? 48 8D 1D ? ? ? ? E8",
+    "GObjects": "89 0D ? ? ? ? 48 8B DF 48 89 5C 24",
+    "PlayerController": "48 8B 0D ? ? ? ? 48 85 C9 74 ? E8 ? ? ? ? 84 C0",
+    "BoneMatrix": "48 8B ? ? ? ? ? 45 33 C0 4C 8B ? 48 85"
+  },
+  "offsets": {
+    "PlayerArray": "0x68",
+    "PlayerCount": "0x70",
+    "RootComponent": "0x1A8",
+    "RelativeLocation": "0x11C",
+    "BoneArray": "0x5E0",
+    "BoneCount": "0x5E8",
+    "CurrentWeapon": "0x628",
+    "Health": "0x1398",
+    "MaxHealth": "0x139C",
+    "IsDBNO": "0x52C",
+    "TeamIndex": "0x648"
+  }
+}
